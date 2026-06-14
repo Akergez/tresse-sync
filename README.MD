@@ -1,0 +1,1 @@
+Repository only for Tresse Sync plugin releases. Sources: https://gitlab.com/ragusseven/tresse 
